@@ -124,19 +124,6 @@ export function LogicGridLanding({ bonus: BONUS }: { bonus: LogicGridBonus }) {
                     </ul>
                 </section>
 
-                <section className="lg-review" aria-label="Reviews">
-                    <p>{BONUS.review.text}</p>
-                    {BONUS.review.asin && (
-                        <a
-                            className="lg-review-link"
-                            href={`https://www.amazon.com/review/create-review?asin=${BONUS.review.asin}`}
-                            rel="noopener"
-                        >
-                            Write a review on Amazon
-                        </a>
-                    )}
-                </section>
-
                 <footer className="lg-foot">
                     <p>Happy puzzling.</p>
                     <p className="lg-legal">
@@ -190,9 +177,6 @@ padding:7px 10px;font-size:18px;letter-spacing:.04em;text-transform:uppercase}
 .lg-inside li:last-child{border-bottom:1px solid var(--rule)}
 .lg-num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--ink);color:var(--paper);
 display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1}
-.lg-review{margin:40px 0 0;padding:18px 20px;border:1.5px dashed var(--rule);border-radius:12px;text-align:center}
-.lg .lg-review p{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
-.lg-review-link{display:inline-block;margin-top:10px;color:var(--key);font-weight:700;text-underline-offset:3px}
 .lg-foot{margin:54px 0 0;padding-top:22px;border-top:2px solid var(--ink)}
 .lg-foot p{margin:0;font-size:18px}
 .lg-legal{margin-top:8px !important;font-size:13px !important;color:var(--muted);line-height:1.5}

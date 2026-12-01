@@ -285,7 +285,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const titulo = book.title.replace(/\s+[–—]\s+/g, ': ');
     return {
         title: `Free Bonus Pages: ${titulo} | Fun Books Publisher`,
-        description: `Download your free bonus interior pages for ${titulo}. Thank you for your purchase!`,
+        description: `Download your free bonus interior pages for ${titulo}.`,
         openGraph: {
             title: `Free Bonus Pages: ${titulo}`,
             description: `Download your free bonus interior pages for ${titulo}.`,

@@ -23,7 +23,6 @@ export type OneClueBonus = {
     stamp?: string; // default `Bonus case · Case N`
     cta?: string; // default 'Download the bonus case'
     books?: { caseNumber: number; title: string; note: string }[]; // default: only this case's book
-    review?: { text: string; asin?: string }; // neutral review request, shown after the download; link only with an ASIN
 };
 
 export const ONE_CLUE_BONUSES: Record<string, OneClueBonus> = {
@@ -78,9 +77,6 @@ export const ONE_CLUE_BONUSES: Record<string, OneClueBonus> = {
                 note: 'Keep it nearby if you played it: the card for Case 1 detectives only is read on its Key Card Register',
             },
         ],
-        review: {
-            text: 'Closed the file? If you have a minute, an honest review of the book on Amazon, whatever you thought of it, helps other detectives decide.',
-        },
     },
     // Printed as a QR on the gift page of Case 3 (after the epilogue and the ledger). Approved gift: "The Paymaster's
     // Ledger: The Back Pages" (23 nov 2026), an audit of payments played on the Ferry Manifest and the plan of Case 3.
@@ -122,9 +118,6 @@ export const ONE_CLUE_BONUSES: Record<string, OneClueBonus> = {
                 note: 'Keep it nearby if you played it: the page for Case 1 detectives is read on its Key Card Register',
             },
         ],
-        review: {
-            text: 'Closed the file? If you have a minute, an honest review of the book on Amazon, whatever you thought of it, helps other detectives decide.',
-        },
     },
 };
 

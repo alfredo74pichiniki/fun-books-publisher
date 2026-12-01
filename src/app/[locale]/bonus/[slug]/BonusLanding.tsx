@@ -52,7 +52,7 @@ export async function BonusLanding({ bookId }: { bookId: string }) {
                         <p className="aFam">A free gift for readers of {nombre}</p>
                         <h1 id="a-regalo">Your bonus pages are ready.</h1>
                         <p>
-                            Extra pages to print and enjoy, as a thank you for buying the book. No sign-up and no email:
+                            Extra pages to print and enjoy. No sign-up and no email:
                             press the button and the file is yours.
                         </p>
                         <DescargarRegalo href={book.bonusPdf!} libro={book.id} texto="Download the PDF" />
@@ -83,14 +83,6 @@ export async function BonusLanding({ bookId }: { bookId: string }) {
                     </section>
                 )}
 
-                {/^[A-Z0-9]{10}$/.test(book.asin) && (
-                    <section className="aResena" aria-label="Reviews">
-                        <p>Enjoying the book? An honest review on Amazon helps other readers find it.</p>
-                        <a className="aLink" href={`https://www.amazon.com/review/create-review?asin=${book.asin}`} rel="noopener">
-                            Write a review on Amazon
-                        </a>
-                    </section>
-                )}
             </main>
             <footer className="aGiftPie">
                 <p>Fun Books Publisher LLC, Wyoming, USA. Our books are printed and sold by Amazon.</p>

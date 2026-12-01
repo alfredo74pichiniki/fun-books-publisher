@@ -121,21 +121,6 @@ export function OneClueLanding({ bonus: BONUS }: { bonus: OneClueBonus }) {
                     ))}
                 </section>
 
-                {BONUS.review && (
-                    <section className="oc-review" aria-label="Reviews">
-                        <p>{BONUS.review.text}</p>
-                        {BONUS.review.asin && (
-                            <a
-                                className="oc-review-link"
-                                href={`https://www.amazon.com/review/create-review?asin=${BONUS.review.asin}`}
-                                rel="noopener"
-                            >
-                                Write a review on Amazon
-                            </a>
-                        )}
-                    </section>
-                )}
-
                 <footer className="oc-foot">
                     <p className={typewriter.className}>Happy sleuthing.</p>
                     <p className="oc-legal">
@@ -203,10 +188,6 @@ display:flex;align-items:center;justify-content:center;font-size:20px;line-heigh
 .oc-book-name{font-size:17px;font-weight:700;line-height:1.3}
 .oc-book-note{font-size:15px;color:var(--muted)}
 
-.oc-review{margin:40px 0 0;padding:18px 20px;border:1.5px dashed var(--rule);border-radius:12px;text-align:center}
-.oc .oc-review p{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
-.oc-review-link{display:inline-block;margin-top:10px;color:var(--sea);font-weight:700;text-underline-offset:3px}
-.oc-review-link:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
 
 .oc-foot{margin:54px 0 0;padding-top:22px;border-top:2px solid var(--ink)}
 .oc-foot p{margin:0;font-size:18px}

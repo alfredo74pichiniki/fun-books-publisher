@@ -19,7 +19,6 @@ export type LogicGridBonus = {
     lede: string;
     keys: { round: number; chapter: string; puzzle: number }[];
     inside: string[];
-    review: { text: string; asin?: string }; // neutral review request, shown after the download; link only with an ASIN
 };
 
 export const LOGIC_GRID_BONUSES: Record<string, LogicGridBonus> = {
@@ -46,10 +45,6 @@ export const LOGIC_GRID_BONUSES: Record<string, LogicGridBonus> = {
             'A Final Grid with four categories, the size your book does not have: your five round answers are its travelers',
             'Hint A, Hint B, Checkpoint C, an Answer Check, and step-by-step solutions, exactly as in the book',
         ],
-        review: {
-            text: 'Finished the sixth chapter? If you have a minute, an honest review of the book on Amazon, whatever you thought of it, helps other puzzle fans decide.',
-            asin: 'B0HT261DTH',
-        },
     },
 };
 
