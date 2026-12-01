@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
       { source: "/bonus/:path*", headers: fuera },
       { source: "/es/bonus/:path*", headers: fuera },
       { source: "/downloads/:path*", headers: fuera },
+      { source: "/empty-nail", headers: fuera },
+      { source: "/es/empty-nail", headers: fuera },
     ];
   },
   images: {
