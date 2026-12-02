@@ -42,8 +42,8 @@ export default function ContactPage() {
             <h1>{es ? 'Escríbanos' : 'Get in touch'}</h1>
             <p className="aIntro">
                 {es
-                    ? 'Una pregunta sobre un libro, un regalo que no se descarga o cualquier otra cosa: escríbanos aquí y le contestaremos a su correo.'
-                    : 'A question about a book, a gift that will not download, or anything else: write to us here and we will reply to your email.'}
+                    ? 'Una pregunta sobre un libro, un código QR que no funciona o cualquier otra cosa: escríbanos aquí y le contestaremos a su correo.'
+                    : 'A question about a book, a QR code that does not work, or anything else: write to us here and we will reply to your email.'}
             </p>
             <form className="aForm" onSubmit={enviar}>
                 <div>

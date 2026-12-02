@@ -653,7 +653,7 @@ export const BOOKS: Book[] = [
     reviewCount: 0,
     keywords: ["spooky kawaii", "halloween coloring book", "kawaii coloring", "cute halloween", "monochrome", "black and white", "one color", "adults teens"],
     sortOrder: 18,
-    bonusPdf: "/downloads/spooky-kawaii-bonus-e13a7779d47a8ea4.pdf",
+    bonusPdf: "/downloads/spooky-kawaii-e13a7779d47a8ea4.pdf",
   },
 
   // ============ NEW — WITCHY CELESTIAL ============
@@ -682,7 +682,7 @@ export const BOOKS: Book[] = [
     reviewCount: 0,
     keywords: ["witchy coloring book", "celestial coloring", "monochrome", "tarot coloring", "moon phases", "black and white", "one color", "gothic art therapy"],
     sortOrder: 19,
-    bonusPdf: "/downloads/witchy-celestial-bonus-3bdc53dcbed2ba1e.pdf",
+    bonusPdf: "/downloads/witchy-celestial-3bdc53dcbed2ba1e.pdf",
   },
 
   // ============ NEW — OCEAN ANIMALS (kids activity book) ============

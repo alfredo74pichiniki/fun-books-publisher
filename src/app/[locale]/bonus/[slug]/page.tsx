@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { BOOK_ALIASES } from '@/data/books';
 import { getBookBySlugOrAlias, getBooksWithBonus } from '@/data/helpers';
-import { BonusLanding } from './BonusLanding';
 import { COMPASS_GIFTS, COMPASS_SLUGS } from './compass-gifts';
 import { CompassLanding } from './CompassLanding';
 import { CrossOutLanding } from './CrossOutLanding';
@@ -35,6 +34,8 @@ import { OneClueLanding } from './OneClueLanding';
 // CRITICAL once on sale: printed (address and QR) on the gift page of "Logic Grid Puzzles for Adults"
 import { LOGIC_GRID_BONUSES, LOGIC_GRID_SLUGS } from './logic-grid-bonus';
 import { LogicGridLanding } from './LogicGridLanding';
+// Every other book: the same page as /print/<name>
+import { metadatosImprimir, PaginaLibro } from './PaginaLibro';
 
 type Props = {
     params: Promise<{ locale: string; slug: string }>;
@@ -282,6 +283,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         return { title: 'Bonus Not Found | Fun Books Publisher' };
     }
 
+    const imprimir = metadatosImprimir(book);
+    if (imprimir) {
+        return imprimir;
+    }
+
     const titulo = book.title.replace(/\s+[–—]\s+/g, ': ');
     return {
         title: `Free Bonus Pages: ${titulo} | Fun Books Publisher`,
@@ -363,5 +369,5 @@ export default async function BonusPage({ params }: Props) {
         notFound();
     }
 
-    return <BonusLanding bookId={book.id} />;
+    return <PaginaLibro bookId={book.id} />;
 }

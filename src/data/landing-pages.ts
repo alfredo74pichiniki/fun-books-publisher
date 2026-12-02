@@ -57,7 +57,6 @@ export const LANDING_PAGES: Record<string, LandingPage> = {
             "Original monochrome illustrations",
             "Large 8.5\" x 11\" format",
             "Guided X-mark system",
-            "A free printable bonus PDF (QR code inside)",
             "Works with fine-liners, gel pens, markers",
         ],
         faqs: [
@@ -70,11 +69,6 @@ export const LANDING_PAGES: Record<string, LandingPage> = {
                 question: "Is this book too hard for beginners?",
                 answer:
                     "No. The X marks show exactly where to fill with black ink, so you can start on the first page without any experience.",
-            },
-            {
-                question: "What's included besides the printed book?",
-                answer:
-                    "The book has a QR code that opens a free printable bonus PDF on our website. No sign-up and no email.",
             },
         ],
         pageColorTheme: "warm-cream",
@@ -117,7 +111,6 @@ export const LANDING_PAGES: Record<string, LandingPage> = {
             "Original monochrome illustrations",
             "Large 8.5\" x 11\" format",
             "Guided X-mark system",
-            "A free printable bonus PDF (QR code inside)",
             "Works with fine-liners, gel pens, markers",
         ],
         faqs: [
@@ -130,11 +123,6 @@ export const LANDING_PAGES: Record<string, LandingPage> = {
                 question: "Is this book too hard for beginners?",
                 answer:
                     "No. The X marks show exactly where to fill with black ink, so you can start on the first page without any experience.",
-            },
-            {
-                question: "What's included besides the printed book?",
-                answer:
-                    "The book has a QR code that opens a free printable bonus PDF on our website. No sign-up and no email.",
             },
         ],
         pageColorTheme: "warm-cream",

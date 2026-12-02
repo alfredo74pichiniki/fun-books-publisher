@@ -6,7 +6,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     const es = locale === 'es';
     return {
         title: es ? 'Contacto | Fun Books Publisher' : 'Contact us | Fun Books Publisher',
-        description: es ? 'Escriba a Fun Books Publisher: preguntas sobre un libro o un regalo.' : 'Write to Fun Books Publisher about a book or a free gift.',
+        description: es ? 'Escriba a Fun Books Publisher: preguntas sobre un libro o un código QR.' : 'Write to Fun Books Publisher about a book or a QR code.',
         alternates: { canonical: es ? '/es/contact' : '/contact', languages: { en: '/contact', es: '/es/contact', 'x-default': '/contact' } },
     };
 }

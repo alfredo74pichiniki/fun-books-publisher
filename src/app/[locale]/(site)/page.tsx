@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
         title: es ? 'Fun Books Publisher | Libros de actividades para adultos, mayores y niños' : 'Fun Books Publisher | Activity books for adults, seniors and kids',
         description: es
-            ? 'Libros para colorear, misterios, juegos de memoria en letra grande y libros sin pantallas para niños. En Amazon, muchos con un regalo gratis para imprimir.'
-            : 'Coloring books, mystery puzzles, large print memory games and screen-free books for kids. On Amazon, many with a free printable gift.',
+            ? 'Libros para colorear, misterios, juegos de memoria en letra grande y libros sin pantallas para niños. En Amazon.'
+            : 'Coloring books, mystery puzzles, large print memory games and screen-free books for kids. On Amazon.',
         alternates: { canonical: es ? '/es' : '/', languages: { en: '/', es: '/es', 'x-default': '/' } },
     };
 }

@@ -125,7 +125,6 @@
     text-transform: uppercase;
     color: var(--paper);
     background: var(--ink);
-    padding: 1.15rem 2rem 1.1rem;
     border: 1px solid var(--ink);
     border-radius: 0;
     text-decoration: none;
@@ -267,6 +266,12 @@
 .lp-root *, .lp-root *::before, .lp-root *::after {
     margin: revert-layer;
     padding: revert-layer;
+}
+
+/* The rule above weighs as much as .lp-cta and comes later, so it also removed the padding of the buy buttons
+   (they were 26px tall). Here it wins: .lp-root .lp-cta weighs more. */
+.lp-root .lp-cta {
+    padding: 1.15rem 2rem 1.1rem;
 }
 
 /* cookie choice for the Meta Pixel: in the page flow, never over content */

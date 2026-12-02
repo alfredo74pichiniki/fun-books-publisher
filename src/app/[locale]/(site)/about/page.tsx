@@ -39,8 +39,6 @@ export default async function About({ params }: Props) {
                 </ul>
                 <h2>Dónde se compran</h2>
                 <p>Todos nuestros libros los imprime, vende y envía Amazon. El pago, el envío y las devoluciones los lleva Amazon con sus condiciones.</p>
-                <h2>Los regalos</h2>
-                <p>Muchos libros traen un código QR en las últimas páginas. Lleva a una página de esta web con un regalo para imprimir, sin registro y sin correo.</p>
                 <h2>Quién está detrás</h2>
                 <p>Fun Books Publisher LLC, una empresa registrada en Wyoming, Estados Unidos.</p>
                 <div className="aAcc">
@@ -63,8 +61,6 @@ export default async function About({ params }: Props) {
             </ul>
             <h2>Where to buy</h2>
             <p>Every book is printed, sold and shipped by Amazon. Payment, delivery and returns are handled by Amazon under its own policies.</p>
-            <h2>The free gifts</h2>
-            <p>Many books carry a QR code in the last pages. It opens a page on this site with a printable gift, with no sign-up and no email.</p>
             <h2>Who we are</h2>
             <p>Fun Books Publisher LLC, a company registered in Wyoming, USA.</p>
             <div className="aAcc">

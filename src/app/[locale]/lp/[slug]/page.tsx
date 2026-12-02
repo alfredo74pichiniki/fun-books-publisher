@@ -251,7 +251,7 @@ export default async function LandingPage(props: { params: Params }) {
                     </h2>
                     <p className="mx-auto mt-10 max-w-lg text-[1.15rem] leading-[2] text-[#d6c9ad]">
                         Printed and shipped by Amazon, with Amazon&apos;s
-                        returns. A free printable bonus PDF comes with the book.
+                        returns.
                     </p>
                     <div className="mt-14">
                         <BuyOnAmazonButton

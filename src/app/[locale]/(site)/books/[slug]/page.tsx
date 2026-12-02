@@ -94,11 +94,6 @@ export default async function LibroPage({ params }: Props) {
                         <dt>ASIN</dt>
                         <dd>{libro.asin}</dd>
                     </dl>
-                    {libro.regalo && (
-                        <div className="aRegaloCaja">
-                            <p>{t.regaloCaja}</p>
-                        </div>
-                    )}
                 </div>
             </article>
 
