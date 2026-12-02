@@ -62,7 +62,7 @@ export const T = {
         escaparate: 'Five of our books on a shelf',
         hechos: [
             { t: 'Sold and shipped by Amazon', d: 'You buy on Amazon, with Amazon delivery and returns.' },
-            { t: 'Made for pen or pencil', d: 'Almost all are paperbacks, made to be used with a pen or pencil.' },
+            { t: 'Made for pen or pencil', d: 'Paperbacks made to be used with a pen or pencil.' },
             { t: 'Large print where it matters', d: 'Our books for seniors are set in large, clear type.' },
             { t: 'English and Spanish', d: 'Puzzle books in both languages, and memory exercises in Spanish.' },
         ],
@@ -134,7 +134,7 @@ export const T = {
         escaparate: 'Cinco de nuestros libros en una estantería',
         hechos: [
             { t: 'Los vende y envía Amazon', d: 'Compra en Amazon, con su envío y sus devoluciones.' },
-            { t: 'Para bolígrafo o lápiz', d: 'Casi todos son de tapa blanda, pensados para usar con bolígrafo o lápiz.' },
+            { t: 'Para bolígrafo o lápiz', d: 'Libros de tapa blanda pensados para usar con bolígrafo o lápiz.' },
             { t: 'Letra grande donde hace falta', d: 'Los libros para mayores llevan letra grande y clara.' },
             { t: 'En inglés y en español', d: 'Pasatiempos en los dos idiomas y ejercicios de memoria en español.' },
         ],

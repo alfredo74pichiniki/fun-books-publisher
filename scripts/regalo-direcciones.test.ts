@@ -173,7 +173,7 @@ test('the PDFs of the eight books and the sample answer 200 and are not indexed'
     }
 });
 
-test('the sample is saved with a plain name, and its address sends no name of its own', async () => {
+test('the sample is saved with a plain name, by the link and by the file itself', async () => {
     const m = cruceDe('cozy-escapes')!.muestra;
     assert.ok(m.tipo === 'libro');
     for (const ruta of ['/print/cozy-escapes', '/es/bonus/cozy-escapes']) {
@@ -181,7 +181,7 @@ test('the sample is saved with a plain name, and its address sends no name of it
         assert.ok(enlace.includes('download="cozy-escapes-mysteries-sample.pdf"'), enlace);
     }
     const r = await fetch(WEB + m.pdf, { method: 'HEAD' });
-    assert.equal(r.headers.get('content-disposition'), null);
+    assert.equal(r.headers.get('content-disposition'), 'inline; filename="cozy-escapes-mysteries-sample.pdf"');
 });
 
 test('the two old PDF addresses always lead to the new PDF: noindex, and the plain file name', async () => {

@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 const PREGUNTAS = {
     en: [
         ['Where can I buy your books?', 'On Amazon. Every book is printed, sold and shipped by Amazon. Each book page on this site has a button that opens it on Amazon.'],
-        ['Are they paperbacks, Kindle or hardcover?', 'Almost all are paperbacks, made to be used with a pen or pencil. A few also have a Kindle or a hardcover edition: the book page lists the formats Amazon has.'],
+        ['Are they paperbacks, Kindle or hardcover?', 'Our books come in paperback, made to be used with a pen or pencil. A few also have a Kindle or a hardcover edition: the book page lists the formats Amazon has.'],
         ['How do I use the QR code in my book?', 'Scan the QR code near the end of your book, or type the address printed under it. No sign-up and no email.'],
         ['Can I return a book?', 'Returns and refunds go through Amazon, under Amazon\'s return policy. Start the return from your Amazon orders page.'],
         ['Do you have books in Spanish?', 'Yes: memory exercises, word searches and puzzle books in Spanish, in large print for seniors.'],
@@ -30,7 +30,7 @@ const PREGUNTAS = {
     ],
     es: [
         ['¿Dónde se compran sus libros?', 'En Amazon. Amazon imprime, vende y envía todos los libros. Cada ficha de esta web tiene un botón que abre el libro en Amazon.'],
-        ['¿Son de tapa blanda, Kindle o tapa dura?', 'Casi todos son de tapa blanda, pensados para usar con bolígrafo o lápiz. Algunos tienen además versión Kindle o tapa dura: la ficha de cada libro dice los formatos que tiene Amazon.'],
+        ['¿Son de tapa blanda, Kindle o tapa dura?', 'Nuestros libros están en tapa blanda, pensados para usar con bolígrafo o lápiz. Algunos tienen además versión Kindle o tapa dura: la ficha de cada libro dice los formatos que tiene Amazon.'],
         ['¿Cómo uso el código QR de mi libro?', 'Escanee el código QR de las últimas páginas del libro, o escriba la dirección impresa debajo. Sin registro y sin correo.'],
         ['¿Puedo devolver un libro?', 'Las devoluciones las gestiona Amazon, con su política de devoluciones. Empiece la devolución desde sus pedidos de Amazon.'],
         ['¿Tienen libros en español?', 'Sí: ejercicios de memoria, sopas de letras y pasatiempos en español, en letra grande para personas mayores.'],

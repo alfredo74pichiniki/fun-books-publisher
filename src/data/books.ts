@@ -711,6 +711,6 @@ export const BOOKS: Book[] = [
     reviewCount: 0,
     keywords: ["ocean animals", "activity book for kids", "no screen", "puzzles", "coloring", "mazes", "word search", "ages 8-12", "sea creatures"],
     sortOrder: 20,
-    bonusPdf: "/downloads/ocean-fantasy-bonus-9b9e12c7f65bcf62.pdf",
+    bonusPdf: "/downloads/ocean-fantasy-9b9e12c7f65bcf62.pdf",
   },
 ];

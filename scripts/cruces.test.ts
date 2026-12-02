@@ -190,12 +190,14 @@ test('Cozy Escapes gives the same advice in its own page', () => {
     assert.deepEqual(CONTENIDO['cozy-escapes'].consejos.filter((c) => c.includes('odd pages')), [textosImprimir(IMPRIMIR['cozy-escapes'], '').paginas]);
 });
 
-test('the two PDFs that moved: the old address leads to the file of the book, with its download name', async () => {
+test('the PDFs that moved: the old address leads to the file of the book, with its download name', async () => {
     const config = (await import('../next.config')).default as NextConfig;
     const redirecciones = (await config.redirects!()) as { source: string; destination: string; permanent: boolean }[];
     const cabeceras = await config.headers!();
     const movidos = { 'witchy-celestial': '/downloads/witchy-celestial-bonus-3bdc53dcbed2ba1e.pdf', 'spooky-kawaii': '/downloads/spooky-kawaii-bonus-e13a7779d47a8ea4.pdf' };
-    assert.equal(redirecciones.length, 2);
+    assert.equal(redirecciones.length, 3);
+    assert.deepEqual(redirecciones.find((r) => r.source === '/downloads/ocean-fantasy-bonus-9b9e12c7f65bcf62.pdf'),
+        { source: '/downloads/ocean-fantasy-bonus-9b9e12c7f65bcf62.pdf', destination: getBookBySlugOrAlias('ocean')!.bonusPdf!, permanent: true });
     for (const [nombre, antes] of Object.entries(movidos)) {
         const x = IMPRIMIR[nombre];
         const pdf = getBookBySlugOrAlias(nombre)!.bonusPdf!;
@@ -204,6 +206,12 @@ test('the two PDFs that moved: the old address leads to the file of the book, wi
         assert.doesNotMatch(pdf, /bonus/);
         const disposicion = cabeceras.filter((c) => c.source === pdf).flatMap((c) => c.headers);
         assert.deepEqual(disposicion, [{ key: 'Content-Disposition', value: `inline; filename="${x.archivo}"` }]);
+    }
+    // every one of the eight is saved with its plain name, once
+    for (const x of Object.values(IMPRIMIR)) {
+        const pdf = getBookBySlugOrAlias(x.id)!.bonusPdf!;
+        const disposicion = cabeceras.filter((c) => c.source === pdf).flatMap((c) => c.headers);
+        assert.deepEqual(disposicion, [{ key: 'Content-Disposition', value: `inline; filename="${x.archivo}"` }], pdf);
     }
 });
 
