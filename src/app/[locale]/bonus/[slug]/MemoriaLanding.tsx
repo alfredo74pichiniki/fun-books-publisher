@@ -1,6 +1,6 @@
 'use client';
 
-// Gift pages printed (as a QR) in the "Ejercicios de Memoria para Personas Mayores" books (volume 1 and 2). In Spanish.
+// Pages printed (as a QR) in the "Ejercicios de Memoria para Personas Mayores" books (volume 1 and 2). In Spanish.
 // Look of the book interior: black ribbon with stars, ink on warm paper, big readable type for older readers.
 // Data and the permanent slug live in memoria-bonus.ts. Direct download, no email capture (KDP, G202018960).
 
@@ -36,7 +36,7 @@ export function MemoriaLanding({ bonus: BONUS }: { bonus: MemoriaBonus }) {
                 </div>
 
                 <header className="mm-hero">
-                    <p className="mm-kicker">Un regalo para los lectores de {BONUS.book}</p>
+                    <p className="mm-kicker">Para los lectores de {BONUS.book}</p>
                     <h1 className={`mm-title ${display.className}`}>{BONUS.title}</h1>
                     <Filete />
                     <p className="mm-lede">{BONUS.subtitle}.</p>
@@ -61,7 +61,7 @@ export function MemoriaLanding({ bonus: BONUS }: { bonus: MemoriaBonus }) {
                         download
                         onClick={() => track('bonus_download', { book: BONUS.slug })}
                     >
-                        Descargar el regalo
+                        Descargar el PDF
                     </a>
                     <p className="mm-meta">
                         PDF de {BONUS.pages} páginas, {BONUS.size}. Sin registrarse. Puede imprimirlo las veces que quiera.

@@ -28,7 +28,7 @@ export const MEMORIA_BONUSES: Record<string, MemoriaBonus> = {
         title: '100 pasatiempos para imprimir',
         subtitle:
             'Sopas de letras, crucigramas, laberintos, anagramas y sudokus que no están en el libro, con todas las soluciones al final',
-        pdf: '/downloads/ejercicios-memoria-regalo-250f5af46e557380.pdf',
+        pdf: '/downloads/ejercicios-memoria-250f5af46e557380.pdf',
         cover: '/covers/ejercicios-memoria/regalo.jpg',
         pages: 158,
         size: '2,2 MB',
@@ -50,16 +50,16 @@ export const MEMORIA_BONUSES: Record<string, MemoriaBonus> = {
             'Todas las soluciones al final',
         ],
         book: 'Ejercicios de Memoria para Personas Mayores',
-        coverAlt: 'Tres hojas del regalo: una sopa de letras, un crucigrama de utensilios de cocina y un sudoku',
+        coverAlt: 'Tres hojas del PDF: una sopa de letras, un crucigrama de utensilios de cocina y un sudoku',
         english:
-            'In English: a printable gift for readers of our Spanish memory workbook for seniors. 100 puzzles in Spanish (word searches, crosswords, mazes, anagrams and sudokus), with all the answers at the back.',
+            'In English: printable pages for readers of our Spanish memory workbook for seniors. 100 puzzles in Spanish (word searches, crosswords, mazes, anagrams and sudokus), with all the answers at the back.',
     },
     'ejercicios-memoria-2': {
         slug: 'ejercicios-memoria-2',
         title: 'Mi libro de vida y 20 ejercicios fáciles',
         subtitle:
             'Hojas para imprimir en casa que no están en el libro: recuerdos, recetas y consejos para rellenar juntos, y 20 ejercicios de una estrella',
-        pdf: '/downloads/ejercicios-memoria-2-regalo-37d8eba0a6cf8e3c.pdf',
+        pdf: '/downloads/ejercicios-memoria-2-5d190248115a529e.pdf',
         cover: '/covers/ejercicios-memoria-2/regalo.jpg',
         pages: 40,
         size: '100 KB',
@@ -76,13 +76,13 @@ export const MEMORIA_BONUSES: Record<string, MemoriaBonus> = {
             'Mi libro de vida: 14 hojas con preguntas sobre la familia, la casa de la infancia, el trabajo, la comida, la música, las fiestas y los consejos para los nietos',
             'Recuadros para pegar fotos o hacer dibujos',
             'Todas las preguntas son opcionales: se salta la que no quiera contestar',
-            '20 ejercicios extra de una estrella, distintos de los del libro: memoria, atención, lenguaje, cálculo y razonamiento',
+            '20 ejercicios fáciles de una estrella, distintos de los del libro: memoria, atención, lenguaje, cálculo y razonamiento',
             'Letra grande, como en el libro, y todas las soluciones al final',
         ],
         book: 'Ejercicios de Memoria para Personas Mayores, Volumen 2',
-        coverAlt: 'Tres hojas del regalo: Así soy yo, un ejercicio de una estrella y La casa de mi infancia',
+        coverAlt: 'Tres hojas del PDF: Así soy yo, un ejercicio de una estrella y La casa de mi infancia',
         english:
-            'In English: a printable gift for readers of our Spanish memory workbook for seniors. “My life story” pages to fill in together, plus 20 easy exercises with answers.',
+            'In English: printable pages for readers of our Spanish memory workbook for seniors. “My life story” pages to fill in together, plus 20 easy exercises with answers.',
     },
 };
 
