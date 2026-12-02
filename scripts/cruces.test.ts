@@ -195,7 +195,16 @@ test('the PDFs that moved: the old address leads to the file of the book, with i
     const redirecciones = (await config.redirects!()) as { source: string; destination: string; permanent: boolean }[];
     const cabeceras = await config.headers!();
     const movidos = { 'witchy-celestial': '/downloads/witchy-celestial-bonus-3bdc53dcbed2ba1e.pdf', 'spooky-kawaii': '/downloads/spooky-kawaii-bonus-e13a7779d47a8ea4.pdf' };
-    assert.equal(redirecciones.length, 3);
+    assert.equal(redirecciones.length, 5);
+    // Ejercicios de Memoria (2 dec 2026): the PDFs lost "regalo" in their names; the old names lead to the new files
+    for (const [antes, ahora] of [
+        ['/downloads/ejercicios-memoria-2-regalo-37d8eba0a6cf8e3c.pdf', '/downloads/ejercicios-memoria-2-28ef611b13dc1719.pdf'],
+        ['/downloads/ejercicios-memoria-regalo-250f5af46e557380.pdf', '/downloads/ejercicios-memoria-250f5af46e557380.pdf'],
+    ]) {
+        assert.deepEqual(redirecciones.find((r) => r.source === antes), { source: antes, destination: ahora, permanent: true });
+        assert.ok(!existsSync(publico(antes)), `${antes} is no longer a file`);
+        assert.ok(existsSync(publico(ahora)), `${ahora} exists`);
+    }
     assert.deepEqual(redirecciones.find((r) => r.source === '/downloads/ocean-fantasy-bonus-9b9e12c7f65bcf62.pdf'),
         { source: '/downloads/ocean-fantasy-bonus-9b9e12c7f65bcf62.pdf', destination: getBookBySlugOrAlias('ocean')!.bonusPdf!, permanent: true });
     for (const [nombre, antes] of Object.entries(movidos)) {

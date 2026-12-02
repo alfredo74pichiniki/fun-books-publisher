@@ -102,6 +102,17 @@ for (const nombre of NOMBRES) {
     });
 }
 
+test('/print/ejercicios-memoria-2 (QR of the 116-page interior) shows the same page as /bonus/ejercicios-memoria-2', async () => {
+    for (const prefijo of ['', '/es']) {
+        const [p, b] = await Promise.all([pide(`${prefijo}/print/ejercicios-memoria-2`), pide(`${prefijo}/bonus/ejercicios-memoria-2`)]);
+        assert.equal(p.status, 200);
+        assert.equal(b.status, 200);
+        assert.match(p.headers.get('x-robots-tag') ?? '', /noindex/);
+        assert.equal(contenido(await p.text()), contenido(await b.text()));
+    }
+    assert.equal((await pide('/print/ejercicios-memoria')).status, 404, 'volume 1 prints only /bonus/');
+});
+
 test('names that do not exist get the same 404 page under /print as under /bonus', async () => {
     const existe = (n: string) => getBookBySlugOrAlias(n) !== undefined;
     for (const [nombre, prefijo] of ['no-such-book', 'cozy', 'cozy-escapes-2'].flatMap((n) => [[n, ''], [n, '/es']])) {

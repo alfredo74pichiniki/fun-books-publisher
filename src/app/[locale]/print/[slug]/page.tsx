@@ -35,6 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         return {
             title: `${mm.title} | Fun Books Publisher`,
             description: `${mm.subtitle}. Páginas para imprimir para los lectores de ${mm.book}.`,
+            openGraph: { title: mm.title, description: mm.subtitle, images: [mm.cover], type: 'website' },
             robots: { index: false, follow: false },
         };
     }

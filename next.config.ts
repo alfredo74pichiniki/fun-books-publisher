@@ -9,7 +9,7 @@ const PDF_MOVIDOS = [
   { antes: "/downloads/witchy-celestial-bonus-3bdc53dcbed2ba1e.pdf", ahora: "/downloads/witchy-celestial-3bdc53dcbed2ba1e.pdf", archivo: "witchy-celestial.pdf" },
   { antes: "/downloads/spooky-kawaii-bonus-e13a7779d47a8ea4.pdf", ahora: "/downloads/spooky-kawaii-e13a7779d47a8ea4.pdf", archivo: "spooky-kawaii.pdf" },
   { antes: "/downloads/ocean-fantasy-bonus-9b9e12c7f65bcf62.pdf", ahora: "/downloads/ocean-fantasy-9b9e12c7f65bcf62.pdf", archivo: "ocean-fantasy-activity-pack.pdf" },
-  { antes: "/downloads/ejercicios-memoria-2-regalo-37d8eba0a6cf8e3c.pdf", ahora: "/downloads/ejercicios-memoria-2-5d190248115a529e.pdf", archivo: "ejercicios-memoria-2-para-imprimir.pdf" },
+  { antes: "/downloads/ejercicios-memoria-2-regalo-37d8eba0a6cf8e3c.pdf", ahora: "/downloads/ejercicios-memoria-2-28ef611b13dc1719.pdf", archivo: "ejercicios-memoria-2-para-imprimir.pdf" },
   { antes: "/downloads/ejercicios-memoria-regalo-250f5af46e557380.pdf", ahora: "/downloads/ejercicios-memoria-250f5af46e557380.pdf", archivo: "ejercicios-memoria-para-imprimir.pdf" },
 ];
 

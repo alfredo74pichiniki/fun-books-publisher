@@ -1,5 +1,7 @@
-// Gift for "Ejercicios de Memoria para Personas Mayores Volumen 2" (Fun Books Publisher, Spanish). The URL is printed
-// as a QR on page 111 of the book, so THE SLUG IS PERMANENT. Published with Alfredo's OK on 4 Nov 2026.
+// Printable pages for "Ejercicios de Memoria para Personas Mayores" volumes 1 and 2 (Fun Books Publisher, Spanish). The
+// URLs are printed as QR codes in the books, so THE SLUGS ARE PERMANENT. Volume 2: /bonus/ejercicios-memoria-2 on page 111
+// of the 112-page printing (4 Nov 2026) and /print/ejercicios-memoria-2 on page 115 of the 116-page printing (Dec 2026).
+// Never call these pages a gift, bonus or free (house rule, KDP G202018960): see src/catalogo/promesas.ts.
 // The page is in Spanish whatever the locale: the reader of the book reads Spanish.
 // Direct download, no email capture (KDP bonus content rules, G202018960). If the PDF changes, update pages and size.
 
@@ -59,8 +61,8 @@ export const MEMORIA_BONUSES: Record<string, MemoriaBonus> = {
         title: 'Mi libro de vida y 20 ejercicios fáciles',
         subtitle:
             'Hojas para imprimir en casa que no están en el libro: recuerdos, recetas y consejos para rellenar juntos, y 20 ejercicios de una estrella',
-        pdf: '/downloads/ejercicios-memoria-2-5d190248115a529e.pdf',
-        cover: '/covers/ejercicios-memoria-2/regalo.jpg',
+        pdf: '/downloads/ejercicios-memoria-2-28ef611b13dc1719.pdf',
+        cover: '/covers/ejercicios-memoria-2/muestra.jpg',
         pages: 40,
         size: '100 KB',
         steps: [
