@@ -21,6 +21,8 @@ const NOMBRE_AL_GUARDAR = [
   { pdf: "/downloads/power-of-black-and-white-c136e2d14f94e24d.pdf", archivo: "black-and-white-art-therapy.pdf" },
   { pdf: "/downloads/monochrome-mandala-60942847bc43c05e.pdf", archivo: "monochrome-mandala.pdf" },
   { pdf: "/downloads/cozy-escapes-mysteries-sample-d5ce6f87b062ecb0.pdf", archivo: "cozy-escapes-mysteries-sample.pdf" },
+  // The Empty Nail: the same name as the download attribute of its link. A quoted filename may hold spaces (RFC 6266).
+  { pdf: "/downloads/the-empty-nail-58c2416f94f3ecd9.pdf", archivo: "The Empty Nail.pdf" },
 ];
 
 const nextConfig: NextConfig = {

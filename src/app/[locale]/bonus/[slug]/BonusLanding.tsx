@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { Link } from '@/i18n/routing';
 import { cargarCatalogo, porFamilia } from '@/catalogo/cargar';
 import { imprimirDe, textosImprimir } from '@/catalogo/imprimir';
+import { paginaPropia } from '@/catalogo/paginas-propias';
 import { getBookBySlug } from '@/data/helpers';
 import { claseFuentes } from '@/sitio/fuentes';
 import { Libro3d, Portada } from '@/sitio/Libro';
@@ -13,7 +14,8 @@ import '@/sitio/sitio.css';
 // The generic gift page (direction A), used by every book whose gift is a single PDF in books.ts.
 // The address, the PDF and the analytics event are the same as before: only the look changed.
 // Gift pages are always in English: the printed books are in English.
-// The books in src/catalogo/imprimir.ts have their own words, which never promise a gift. The rest keep theirs.
+// The books in src/catalogo/imprimir.ts and src/catalogo/paginas-propias.ts have their own words, which never promise
+// a gift. The rest keep theirs.
 // No file system access here: reading /public from a function would pack every PDF into it.
 
 const CONSEJOS = [
@@ -41,6 +43,8 @@ export async function BonusLanding({ bookId }: { bookId: string }) {
 
     const imprimir = imprimirDe(bookId);
     const t = imprimir && textosImprimir(imprimir, nombre);
+    const propia = t ? undefined : paginaPropia(bookId, nombre);
+    const consejos = t ? consejosImprimir(t.paginas) : propia ? propia.consejos : CONSEJOS;
 
     return (
         <div className={`dA ${claseFuentes}`} lang="en">
@@ -62,11 +66,11 @@ export async function BonusLanding({ bookId }: { bookId: string }) {
                         <div className="aBalda" aria-hidden="true" />
                     </div>
                     <div className="aGiftT">
-                        {t ? (
+                        {t || propia ? (
                             <>
-                                <p className="aFam">{t.para} {nombre}</p>
-                                <h1 id="a-regalo">{t.encabezado}</h1>
-                                <p>{t.texto}</p>
+                                <p className="aFam">{(t ?? propia)!.para} {nombre}</p>
+                                <h1 id="a-regalo">{(t ?? propia)!.encabezado}</h1>
+                                <p>{(t ?? propia)!.texto}</p>
                             </>
                         ) : (
                             <>
@@ -78,15 +82,15 @@ export async function BonusLanding({ bookId }: { bookId: string }) {
                                 </p>
                             </>
                         )}
-                        <DescargarRegalo href={book.bonusPdf!} libro={book.id} texto="Download the PDF" archivo={imprimir?.archivo} />
+                        <DescargarRegalo href={book.bonusPdf!} libro={book.id} texto="Download the PDF" archivo={imprimir?.archivo ?? propia?.archivo} />
                         <p className="aNota">A PDF to print at home. Big files download best on Wi-Fi.</p>
                     </div>
                 </section>
 
-                <section className={t ? 'aConsejos aConsejos4' : 'aConsejos'} aria-labelledby="a-consejos">
+                <section className={consejos.length === 4 ? 'aConsejos aConsejos4' : 'aConsejos'} aria-labelledby="a-consejos">
                     <h2 id="a-consejos">Before you print</h2>
                     <ul>
-                        {(t ? consejosImprimir(t.paginas) : CONSEJOS).map((x) => <li key={x}>{x}</li>)}
+                        {consejos.map((x) => <li key={x}>{x}</li>)}
                     </ul>
                 </section>
 

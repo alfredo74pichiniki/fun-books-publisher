@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { cruceDe } from '@/catalogo/cruces';
 import { imprimirDe, textosImprimir } from '@/catalogo/imprimir';
+import { paginaPropia } from '@/catalogo/paginas-propias';
 import type { Book } from '@/data/books';
 import { BonusLanding } from './BonusLanding';
 // The pages with an active entry in src/catalogo/cruces.ts (next book, follow, sample)
@@ -17,11 +18,12 @@ export function PaginaLibro({ bookId }: { bookId: string }) {
     return <BonusLanding bookId={bookId} />;
 }
 
-/** Title and link preview of the books in src/catalogo/imprimir.ts. Undefined for any other book. */
+/** Title and link preview of the books in src/catalogo/imprimir.ts and paginas-propias.ts. Undefined for any other book. */
 export function metadatosImprimir(book: Book): Metadata | undefined {
+    const titulo = book.title.replace(/\s+[–—]\s+/g, ': ');
     const x = imprimirDe(book.id);
-    if (!x) return undefined;
-    const t = textosImprimir(x, book.title.replace(/\s+[–—]\s+/g, ': '));
+    const t = x ? textosImprimir(x, titulo) : paginaPropia(book.id, titulo);
+    if (!t) return undefined;
     const vista = { title: t.metaTitulo, description: t.metaDescripcion, images: [book.coverImage] };
     return {
         title: `${t.metaTitulo} | Fun Books Publisher`,

@@ -145,8 +145,9 @@ test('/print and /bonus are treated the same: not in the sitemap, no rule in rob
     }
 });
 
+// Ocean has its own words and four tips since 2 Dec 2026 (src/catalogo/paginas-propias.ts, scripts/tercera-tanda.test.ts).
 test('the other pages of the same template keep their three tips', async () => {
-    for (const ruta of ['/bonus/tattoo-flash', '/es/bonus/ink-bliss-imagination', '/bonus/zen-mandalas', '/bonus/ocean']) {
+    for (const ruta of ['/bonus/tattoo-flash', '/es/bonus/ink-bliss-imagination', '/bonus/zen-mandalas']) {
         const juntas = palabras(await pide(ruta).then((r) => r.text())).join(' | ');
         assert.ok(juntas.includes('Print at 100% scale. Letter and A4 paper both work. | Print on one side of the paper so ink never shows through. | Thicker paper (cardstock) works best with markers.'), ruta);
         assert.doesNotMatch(juntas, /odd pages/, ruta);
