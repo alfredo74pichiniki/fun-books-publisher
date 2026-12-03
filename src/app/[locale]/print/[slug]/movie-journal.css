@@ -96,3 +96,6 @@
   .dA.rC.mj .mjFotos h3{font-size:18px}
   .dA.rC.mj .mjT{font-size:15.5px}
 }
+
+/* before printing: a small round stamp, not the X of the coloring books */
+.dA.rC.mj .rConsejos li::before{background:none;border:2px solid var(--naranja);border-radius:50%;width:12px;height:12px;box-sizing:border-box}

@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             title: `${M.metaTitulo} | Fun Books Publisher`,
             description: M.metaDescripcion,
             openGraph: { ...vista, type: 'website' },
-            twitter: { ...vista, card: 'summary_large_image' },
+            twitter: { ...vista, card: 'summary' },
             robots: { index: false, follow: false },
         };
     }
