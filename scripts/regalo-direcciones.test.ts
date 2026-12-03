@@ -113,6 +113,16 @@ test('/print/ejercicios-memoria-2 (QR of the 116-page interior) shows the same p
     assert.equal((await pide('/print/ejercicios-memoria')).status, 404, 'volume 1 prints only /bonus/');
 });
 
+// Its own checks are in scripts/print-peliculas.test.ts.
+test('/print/movie-journal-for-couples (QR on page 127 of Movie Journal for Couples) answers 200, has no /bonus page', async () => {
+    for (const prefijo of ['', '/es']) {
+        const r = await pide(`${prefijo}/print/movie-journal-for-couples`);
+        assert.equal(r.status, 200, prefijo);
+        assert.match(r.headers.get('x-robots-tag') ?? '', /noindex, nofollow, noarchive/);
+        assert.equal((await pide(`${prefijo}/bonus/movie-journal-for-couples`)).status, 404, prefijo);
+    }
+});
+
 test('names that do not exist get the same 404 page under /print as under /bonus', async () => {
     const existe = (n: string) => getBookBySlugOrAlias(n) !== undefined;
     for (const [nombre, prefijo] of ['no-such-book', 'cozy', 'cozy-escapes-2'].flatMap((n) => [[n, ''], [n, '/es']])) {

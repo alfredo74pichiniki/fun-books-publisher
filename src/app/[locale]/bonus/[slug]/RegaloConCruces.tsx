@@ -59,7 +59,7 @@ function Marcas({ titulo, lista }: { titulo: string; lista: Marca[] }) {
     );
 }
 
-function CabeceraRegalo({ libro }: { libro: string }) {
+export function CabeceraRegalo({ libro }: { libro: string }) {
     // A copy of the site header with one change: its Amazon button follows the store of the reader and is counted.
     const t = textos('en');
     return (
