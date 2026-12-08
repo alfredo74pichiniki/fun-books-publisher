@@ -30,7 +30,7 @@ const NOMBRE_AL_GUARDAR = [
   // The Red Pen Report (/print/red-pen-report): same name as the download attribute of its link.
   { pdf: "/downloads/red-pen-report-4c2a611fbf710907.pdf", archivo: "the-red-pen-report.pdf" },
   // American Mahjong for Beginners (/print/american-mah-jongg): same name as the download attribute of its link.
-  { pdf: "/downloads/american-mah-jongg-95129a5fa40ddb42.pdf", archivo: "american-mah-jongg-game-night-pages.pdf" },
+  { pdf: "/downloads/american-mah-jongg-95129a5fa40ddb42.pdf", archivo: "american-mahjong-game-night-pages.pdf" },
 ];
 
 const nextConfig: NextConfig = {

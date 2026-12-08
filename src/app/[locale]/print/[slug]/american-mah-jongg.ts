@@ -16,13 +16,13 @@ export const MAH_JONGG = {
     libro: LIBRO,
     pdf: '/downloads/american-mah-jongg-95129a5fa40ddb42.pdf',
     /** The name of the PDF when a reader saves it (also in next.config.ts, NOMBRE_AL_GUARDAR). */
-    archivo: 'american-mah-jongg-game-night-pages.pdf',
+    archivo: 'american-mahjong-game-night-pages.pdf',
     paginas: 8,
     pesoMB: '0.1',
     para: 'For readers of',
     encabezado: 'Game Night: your first game with real tiles, one step at a time.',
     texto:
-        'Eight pages to print at home: four double-sided sheets, one for each seat at the table. They are made for beginners playing their first game with their own tiles and three friends. Each sheet says which tiles to take, what to pass in the Charleston and what to do at every numbered step, until the game ends in a Mah Jongg. No sign-up and no email: press the button and the file is yours.',
+        'Eight pages to print at home: four double-sided sheets, one for each seat at the table. They are made for beginners playing their first game with their own tiles and three friends. Each sheet says which tiles to take, what to pass in the Charleston and what to do at each of your numbered steps, until the game ends in a Mah Jongg. No sign-up and no email: press the button and the file is yours.',
     frente: {
         src: '/covers/american-mah-jongg/page-1.jpg',
         alt: 'Page 1 of the PDF: the East sheet. The three things to do before you start, pictures of the 14 tiles East takes from the table, the three passes of the Charleston and step 1.',
@@ -78,6 +78,6 @@ export const MAH_JONGG = {
         { titulo: 'Set the table', texto: 'Lay all 152 tiles face up in the middle, sorted by kind, and keep the book open at the Practice Card.' },
         { titulo: 'Play', texto: 'Read your steps aloud in number order. The numbers match on all four sheets, so everyone knows whose turn it is.' },
     ],
-    metaTitulo: 'Print at Home: American Mah Jongg Game Night Pages',
+    metaTitulo: 'Print at Home: American Mahjong Game Night Pages',
     metaDescripcion: `Four seat sheets for a guided first game with real tiles, for readers of ${LIBRO}, in one 8-page PDF to print at home.`,
 } as const;
