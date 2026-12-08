@@ -60,7 +60,7 @@ export const RED_PEN = {
             titulo: 'Answer keys',
             texto: 'Every answer points to its page: "Rule 14, page 60" or "Week 9, page 39".',
             src: '/covers/red-pen-report/page-10-small.jpg',
-            alt: 'Page 10: the Pretest answer key, with the rule and the page of the workbook next to every answer.',
+            alt: 'Page 10: the Pretest answer key, with the rule and the page of the workbook next to every answer. The answers are blurred here, so the Pretest stays a real test.',
         },
         {
             paginas: 'Pages 12 and 13',
