@@ -1,0 +1,88 @@
+/* /print/american-mah-jongg, on top of regalo-cruces.css. Everything is under .dA.rC.mh, so no other page changes.
+   One idea: a game table at night. Two printed sheets under the lamp, the four seat sheets laid out on a dark rack,
+   and the steps counted on ivory tiles.
+   Colors are the site ones, already measured: --luz #F6F3EC, --tenue #B9C5DB and --naranja #FF8A2B on navy #071226
+   (16.6, 10.2 and 7.9 to 1). The rack band is darker (#03070E): --luz 18.3:1, --tenue 11.6:1, --naranja 8.9:1 on it.
+   The numbers on the tiles are navy #071226 on --luz (16.6:1). The tiles are decoration, never the only text. */
+
+/* a single ivory tile with one orange dot where the other pages show the book cover (no cover on the site yet) */
+.dA.rC.mh .mhPieza{flex:none;width:40px;height:54px;position:relative;border-radius:6px;background:var(--luz);
+  box-shadow:inset 0 -6px 0 #D9CFBC,0 8px 14px rgba(0,0,0,.55)}
+.dA.rC.mh .mhPieza::after{content:"";position:absolute;left:50%;top:44%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;
+  border:3px solid var(--naranja);box-sizing:border-box}
+
+/* 1. two sheets under the lamp */
+.dA.rC.mh .mhEscena{position:relative;z-index:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start;width:min(620px,100%)}
+.dA.rC.mh .mhEscena>*{grid-row:1}
+.dA.rC.mh .mhDetras{grid-column:5 / 13;margin-top:70px;transform:rotate(4deg);padding:2.4%}
+.dA.rC.mh .mhDelante{grid-column:1 / 10;transform:rotate(-2deg);padding:2.4%}
+.dA.rC.mh .mhEscena .rHoja{width:100%}
+.dA.rC.mh .mhEscena img{display:block;width:100%;height:auto}
+
+/* 2. the rack: four seat sheets side by side, each standing on an ivory edge like a tile */
+.dA.rC.mh .mhAsientos{max-width:1296px;margin:120px auto 0;padding:0 28px}
+.dA.rC.mh .mhCab{max-width:var(--ancho);margin:0 auto 34px;padding:0 28px}
+.dA.rC.mh .mhCab h2,.dA.rC.mh .mhUso h2{font-size:clamp(40px,4.4vw,64px)}
+.dA.rC.mh .mhFotos{position:relative;list-style:none;margin:0;padding:52px 34px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;
+  background:#03070E;border-radius:6px;box-shadow:0 0 0 1px rgba(190,210,255,.14),0 40px 80px -24px rgba(0,0,0,.8)}
+.dA.rC.mh .mhFotos li{display:grid;grid-template-rows:auto 1fr;gap:18px;min-width:0}
+.dA.rC.mh .mhFotos img{display:block;width:100%;height:auto;background:#fff;border-radius:3px;border-bottom:6px solid #D9CFBC;
+  box-shadow:0 0 0 1px rgba(255,255,255,.08),0 14px 30px -10px rgba(0,0,0,.9)}
+.dA.rC.mh .mhNum{color:var(--naranja);font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.dA.rC.mh .mhFotos h3{font-size:26px;line-height:1.2;margin-bottom:8px}
+.dA.rC.mh .mhT{font-size:16.5px;line-height:1.5;color:var(--tenue)}
+
+/* the step numbers, on ivory tiles */
+.dA.rC.mh .mhFicha{position:relative;display:grid;place-items:center;width:56px;height:72px;border-radius:8px;background:var(--luz);
+  box-shadow:inset 0 -7px 0 #D9CFBC,0 10px 18px -6px rgba(0,0,0,.7);flex:none}
+.dA.rC.mh .mhFicha span{margin-top:-6px;font-family:var(--a-display),Georgia,serif;font-size:32px;font-weight:600;line-height:1;color:#071226}
+
+/* 3. how to use them */
+.dA.rC.mh .mhUso{max-width:var(--ancho);margin:120px auto 0;padding:0 28px}
+.dA.rC.mh .mhUso h2{margin-bottom:38px}
+.dA.rC.mh .mhPasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--linea)}
+.dA.rC.mh .mhPasos li{padding:32px 28px 8px 0;display:grid;align-content:start;gap:12px}
+.dA.rC.mh .mhPasos li+li{padding-left:28px;border-left:1px solid var(--linea)}
+.dA.rC.mh .mhPasos h3{font-size:26px;margin-top:8px}
+.dA.rC.mh .mhPasos p{font-size:17.5px;line-height:1.5;color:var(--tenue)}
+
+.dA.rC.mh .rPasos li{grid-template-columns:72px minmax(0,1fr)}
+
+@media (max-width:1100px){
+  .dA.rC.mh .mhFotos{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 24px;padding:44px 26px}
+  .dA.rC.mh .mhPasos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dA.rC.mh .mhPasos li:nth-child(3){padding-left:0;border-left:0}
+  .dA.rC.mh .mhPasos li:nth-child(n+3){border-top:1px solid var(--linea);margin-top:24px}
+}
+@media (max-width:900px){
+  .dA.rC.mh .mhDe{margin-bottom:16px}
+  .dA.rC.mh .mhPieza{width:34px;height:46px}
+  .dA.rC.mh .mhEscena{width:min(96%,520px)}
+  .dA.rC.mh .mhAsientos{margin-top:80px;padding:0 8px}
+  .dA.rC.mh .mhCab{padding:0 10px;margin-bottom:24px}
+  .dA.rC.mh .mhCab h2,.dA.rC.mh .mhUso h2{font-size:clamp(34px,9vw,52px)}
+  /* the rack turns: sheets one under the other */
+  .dA.rC.mh .mhFotos{grid-template-columns:minmax(0,1fr);gap:22px;padding:24px 22px}
+  .dA.rC.mh .mhFotos li{grid-template-columns:minmax(0,38%) minmax(0,1fr);grid-template-rows:none;gap:18px;align-items:center}
+  .dA.rC.mh .mhFotos li+li{padding-top:22px;border-top:1px solid rgba(190,210,255,.14)}
+  .dA.rC.mh .mhFotos h3{font-size:22px}
+  .dA.rC.mh .mhUso{margin-top:80px;padding:0 18px}
+  .dA.rC.mh .mhUso h2{margin-bottom:24px}
+  .dA.rC.mh .mhPasos{grid-template-columns:minmax(0,1fr)}
+  .dA.rC.mh .mhPasos li,.dA.rC.mh .mhPasos li+li,.dA.rC.mh .mhPasos li:nth-child(3){grid-template-columns:60px minmax(0,1fr);column-gap:18px;row-gap:4px;padding:20px 0;border-left:0;margin-top:0}
+  .dA.rC.mh .mhPasos li+li{border-top:1px solid var(--linea)}
+  .dA.rC.mh .mhPasos .mhFicha{grid-row:1 / span 2;align-self:start}
+  .dA.rC.mh .mhPasos h3{margin-top:2px;font-size:22px}
+  .dA.rC.mh .mhFicha{width:48px;height:62px}
+  .dA.rC.mh .mhFicha span{font-size:27px}
+  .dA.rC.mh .rPasos li{grid-template-columns:60px minmax(0,1fr)}
+}
+@media (max-width:420px){
+  .dA.rC.mh .mhFotos{padding:20px 16px}
+  .dA.rC.mh .mhFotos li{grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:14px}
+  .dA.rC.mh .mhFotos h3{font-size:20px}
+  .dA.rC.mh .mhT{font-size:15.5px}
+}
+
+/* before printing: a small ivory square, not the X of the coloring books */
+.dA.rC.mh .rConsejos li::before{background:var(--luz);border-radius:2px;width:10px;height:13px}

@@ -133,6 +133,16 @@ test('/print/red-pen-report (QR on page 189 of Vocabulary Builder and Grammar Wo
     }
 });
 
+// Its own checks are in scripts/print-american-mah-jongg.test.ts.
+test('/print/american-mah-jongg (QR at the end of American Mah Jongg for Beginners) answers 200, has no /bonus page', async () => {
+    for (const prefijo of ['', '/es']) {
+        const r = await pide(`${prefijo}/print/american-mah-jongg`);
+        assert.equal(r.status, 200, prefijo);
+        assert.match(r.headers.get('x-robots-tag') ?? '', /noindex, nofollow, noarchive/);
+        assert.equal((await pide(`${prefijo}/bonus/american-mah-jongg`)).status, 404, prefijo);
+    }
+});
+
 test('names that do not exist get the same 404 page under /print as under /bonus', async () => {
     const existe = (n: string) => getBookBySlugOrAlias(n) !== undefined;
     for (const [nombre, prefijo] of ['no-such-book', 'cozy', 'cozy-escapes-2'].flatMap((n) => [[n, ''], [n, '/es']])) {
