@@ -1,4 +1,4 @@
-// Checks for /print/american-mah-jongg, the address printed as a QR at the end of "American Mah Jongg for Beginners".
+// Checks for /print/american-mah-jongg, the address printed as a QR at the end of "American Mahjong for Beginners".
 // CRITICAL: the address is printed on paper, so it can never stop working. The book is not on sale yet (no ASIN).
 // The first test reads only the code; the others need a running site.
 // Run:  npx tsx --test scripts/print-american-mah-jongg.test.ts            (a local server on http://localhost:3471)
@@ -12,7 +12,7 @@ import { PROMESAS } from '../src/catalogo/promesas';
 
 const WEB = process.env.FBP_WEB ?? 'http://localhost:3471';
 const RUTA = '/print/american-mah-jongg';
-const PDF_MD5 = 'b37d0e09ac1cf0044a17c64aff7cc9a8'; // the approved file: 8 letter-size pages
+const PDF_MD5 = '95129a5fa40ddb423149c469d2c4f83a'; // the approved file: 8 letter-size pages
 // House rules for this page (Alfredo, Dec 2026): no promise, no review request, no stars, no long dashes, and never the
 // name of the league that publishes the yearly card.
 const PROHIBIDAS = /(?<![\w-])(exclusive|unlock(ed|s)?|reviews?|stars?|rating|thank(s| you)?|extra|NMJL|league|official)(?![\w-])|[–—]/i;

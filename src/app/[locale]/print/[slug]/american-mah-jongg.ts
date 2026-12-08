@@ -1,20 +1,20 @@
 // CRITICAL: funbookpublisher.com/print/american-mah-jongg is printed as a QR at the end of the paperback
-// "American Mah Jongg for Beginners" (Fun Books Publisher, 8.5 x 11 in, Dec 2026; working title).
+// "American Mahjong for Beginners: Large Print, Learn and Play Solo" (Fun Books Publisher, 8.5 x 11 in, Dec 2026).
 // THE SLUG IS PERMANENT. The book is not on sale yet (no ASIN): nothing here links to its Amazon page.
 // The page only lives under /print (no /bonus address). Its words never promise a gift or a reward
 // (src/catalogo/promesas.ts), never ask for a review, and never name the league that publishes the yearly card.
-// The PDF is the file approved for this book (md5 b37d0e09ac1cf0044a17c64aff7cc9a8, 8 letter-size pages):
+// The PDF is the file approved for this book (md5 95129a5fa40ddb423149c469d2c4f83a, 8 letter-size pages):
 // if it changes, change its name, `pdf`, `pesoMB` and the md5 in scripts/print-american-mah-jongg.test.ts.
 
 /** The title of the book. If the final title changes, change it here only (the PDF prints its own footer). */
-const LIBRO = 'American Mah Jongg for Beginners';
+const LIBRO = 'American Mahjong for Beginners';
 
 export type Asiento = { paginas: string; titulo: string; texto: string; src: string; alt: string };
 
 export const MAH_JONGG = {
     slug: 'american-mah-jongg',
     libro: LIBRO,
-    pdf: '/downloads/american-mah-jongg-b37d0e09ac1cf004.pdf',
+    pdf: '/downloads/american-mah-jongg-95129a5fa40ddb42.pdf',
     /** The name of the PDF when a reader saves it (also in next.config.ts, NOMBRE_AL_GUARDAR). */
     archivo: 'american-mah-jongg-game-night-pages.pdf',
     paginas: 8,

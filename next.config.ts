@@ -29,8 +29,8 @@ const NOMBRE_AL_GUARDAR = [
   { pdf: "/downloads/movie-journal-for-couples-8e09d2b1b4ae1519.pdf", archivo: "movie-journal-for-couples-stamps-and-tabs.pdf" },
   // The Red Pen Report (/print/red-pen-report): same name as the download attribute of its link.
   { pdf: "/downloads/red-pen-report-4c2a611fbf710907.pdf", archivo: "the-red-pen-report.pdf" },
-  // American Mah Jongg for Beginners (/print/american-mah-jongg): same name as the download attribute of its link.
-  { pdf: "/downloads/american-mah-jongg-b37d0e09ac1cf004.pdf", archivo: "american-mah-jongg-game-night-pages.pdf" },
+  // American Mahjong for Beginners (/print/american-mah-jongg): same name as the download attribute of its link.
+  { pdf: "/downloads/american-mah-jongg-95129a5fa40ddb42.pdf", archivo: "american-mah-jongg-game-night-pages.pdf" },
 ];
 
 const nextConfig: NextConfig = {

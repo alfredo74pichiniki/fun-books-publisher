@@ -134,7 +134,7 @@ test('/print/red-pen-report (QR on page 189 of Vocabulary Builder and Grammar Wo
 });
 
 // Its own checks are in scripts/print-american-mah-jongg.test.ts.
-test('/print/american-mah-jongg (QR at the end of American Mah Jongg for Beginners) answers 200, has no /bonus page', async () => {
+test('/print/american-mah-jongg (QR at the end of American Mahjong for Beginners) answers 200, has no /bonus page', async () => {
     for (const prefijo of ['', '/es']) {
         const r = await pide(`${prefijo}/print/american-mah-jongg`);
         assert.equal(r.status, 200, prefijo);

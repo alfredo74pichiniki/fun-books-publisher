@@ -9,7 +9,7 @@ import '@/sitio/sitio.css';
 import '../../bonus/[slug]/regalo-cruces.css';
 import './american-mah-jongg.css';
 
-// The page printed as a QR in "American Mah Jongg for Beginners": 1 the pages to print, 2 the four seats (one sheet
+// The page printed as a QR in "American Mahjong for Beginners": 1 the pages to print, 2 the four seats (one sheet
 // each, laid out like a rack of tiles), 3 how to use them, 4 follow the author on Amazon. Same site look and parts as
 // the other /print pages (navy night, one orange, paper under a lamp). Always in English, like the book.
 // No link to the book on Amazon: it is not on sale yet.

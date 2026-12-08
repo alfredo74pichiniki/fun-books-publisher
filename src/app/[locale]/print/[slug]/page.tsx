@@ -24,7 +24,7 @@ const PELICULAS = MOVIE_JOURNAL.slug;
 // /print, no /bonus page.
 const RED_PEN_SLUG = RED_PEN.slug;
 
-// CRITICAL: printed as a QR at the end of "American Mah Jongg for Beginners" (Dec 2026). Only under /print, no /bonus
+// CRITICAL: printed as a QR at the end of "American Mahjong for Beginners" (Dec 2026). Only under /print, no /bonus
 // page.
 const MAH_JONGG_SLUG = MAH_JONGG.slug;
 
