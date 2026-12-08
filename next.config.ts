@@ -27,6 +27,8 @@ const NOMBRE_AL_GUARDAR = [
   { pdf: "/downloads/the-empty-nail-58c2416f94f3ecd9.pdf", archivo: "The Empty Nail.pdf" },
   // Movie Journal for Couples (/print/movie-journal-for-couples): same name as the download attribute of its link.
   { pdf: "/downloads/movie-journal-for-couples-8e09d2b1b4ae1519.pdf", archivo: "movie-journal-for-couples-stamps-and-tabs.pdf" },
+  // The Red Pen Report (/print/red-pen-report): same name as the download attribute of its link.
+  { pdf: "/downloads/red-pen-report-4c2a611fbf710907.pdf", archivo: "the-red-pen-report.pdf" },
 ];
 
 const nextConfig: NextConfig = {

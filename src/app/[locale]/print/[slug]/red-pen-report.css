@@ -1,0 +1,87 @@
+/* /print/red-pen-report, on top of regalo-cruces.css. Everything is under .dA.rC.rp, so no other page changes.
+   One idea: an editor's desk. Two printed sheets under the lamp, the five parts of the file as proof sheets with a
+   red margin rule, and numbers circled in the margin the way an editor marks a proof.
+   Colors are the site ones, already measured: --luz #F6F3EC, --tenue #B9C5DB and --naranja #FF8A2B on navy #071226
+   (16.6, 10.2 and 7.9 to 1). The proof band is darker (#03070E): --luz 18.3:1, --tenue 11.6:1, --naranja 8.9:1 on it.
+   The margin rules and circles are decoration, never text. */
+
+/* a pen nib where the other pages show the book cover (this book has no cover on the site yet) */
+.dA.rC.rp .rpPluma{flex:none;width:22px;height:58px;position:relative;filter:drop-shadow(0 8px 14px rgba(0,0,0,.55));
+  background:linear-gradient(var(--naranja),var(--naranja)) top / 100% 64% no-repeat;border-radius:4px 4px 0 0}
+.dA.rC.rp .rpPluma::after{content:"";position:absolute;left:0;right:0;bottom:0;height:36%;background:var(--luz);
+  clip-path:polygon(0 0,100% 0,50% 100%)}
+
+/* 1. two sheets side by side, like two seats */
+.dA.rC.rp .rpEscena{position:relative;z-index:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start;width:min(620px,100%)}
+.dA.rC.rp .rpEscena>*{grid-row:1}
+.dA.rC.rp .rpDetras{grid-column:5 / 13;margin-top:70px;transform:rotate(4deg);padding:2.4%}
+.dA.rC.rp .rpDelante{grid-column:1 / 10;transform:rotate(-2deg);padding:2.4%}
+.dA.rC.rp .rpEscena .rHoja{width:100%}
+.dA.rC.rp .rpEscena img{display:block;width:100%;height:auto}
+
+/* 2. the proof band: five sheets, each with a red margin rule on its left */
+.dA.rC.rp .rpPruebas{max-width:1296px;margin:120px auto 0;padding:0 28px}
+.dA.rC.rp .rpCab{max-width:var(--ancho);margin:0 auto 34px;padding:0 28px}
+.dA.rC.rp .rpCab h2,.dA.rC.rp .rpUso h2{font-size:clamp(40px,4.4vw,64px)}
+.dA.rC.rp .rpFotos{position:relative;list-style:none;margin:0;padding:52px 30px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;
+  background:#03070E;border-radius:6px;box-shadow:0 0 0 1px rgba(190,210,255,.14),0 40px 80px -24px rgba(0,0,0,.8)}
+.dA.rC.rp .rpFotos li{display:grid;grid-template-rows:auto 1fr;gap:18px;min-width:0}
+.dA.rC.rp .rpFotos img{display:block;width:100%;height:auto;background:#fff;border-radius:2px;border-left:5px solid var(--naranja);box-shadow:0 0 0 1px rgba(255,255,255,.08),0 14px 30px -10px rgba(0,0,0,.9)}
+.dA.rC.rp .rpNum{color:var(--naranja);font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.dA.rC.rp .rpFotos h3{font-size:22px;line-height:1.2;margin-bottom:8px}
+.dA.rC.rp .rpT{font-size:16.5px;line-height:1.5;color:var(--tenue)}
+
+/* numbers circled in the margin, like an editor's mark */
+.dA.rC.rp .rpMarca{position:relative;display:grid;place-items:center;width:72px;height:72px;border-radius:52% 48% 55% 45% / 48% 55% 45% 52%;border:2.5px solid var(--naranja);transform:rotate(-6deg);flex:none}
+.dA.rC.rp .rpMarca span{transform:rotate(6deg);font-family:var(--a-display),Georgia,serif;font-size:32px;font-weight:600;line-height:1;color:var(--luz)}
+
+/* 3. how to use them */
+.dA.rC.rp .rpUso{max-width:var(--ancho);margin:120px auto 0;padding:0 28px}
+.dA.rC.rp .rpUso h2{margin-bottom:38px}
+.dA.rC.rp .rpPasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--linea)}
+.dA.rC.rp .rpPasos li{padding:32px 28px 8px 0;display:grid;align-content:start;gap:12px}
+.dA.rC.rp .rpPasos li+li{padding-left:28px;border-left:1px solid var(--linea)}
+.dA.rC.rp .rpPasos h3{font-size:26px;margin-top:8px}
+.dA.rC.rp .rpPasos p{font-size:17.5px;line-height:1.5;color:var(--tenue)}
+
+.dA.rC.rp .rPasos li{grid-template-columns:72px minmax(0,1fr)}
+
+@media (max-width:1100px){
+  .dA.rC.rp .rpFotos{gap:18px;padding:48px 20px}
+  .dA.rC.rp .rpFotos h3{font-size:19px}
+  .dA.rC.rp .rpPasos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dA.rC.rp .rpPasos li:nth-child(3){padding-left:0;border-left:0}
+  .dA.rC.rp .rpPasos li:nth-child(n+3){border-top:1px solid var(--linea);margin-top:24px}
+}
+@media (max-width:900px){
+  .dA.rC.rp .rpDe{margin-bottom:16px}
+  .dA.rC.rp .rpPluma{width:18px;height:48px}
+  .dA.rC.rp .rpEscena{width:min(96%,520px)}
+  .dA.rC.rp .rpPruebas{margin-top:80px;padding:0 8px}
+  .dA.rC.rp .rpCab{padding:0 10px;margin-bottom:24px}
+  .dA.rC.rp .rpCab h2,.dA.rC.rp .rpUso h2{font-size:clamp(34px,9vw,52px)}
+  /* the band turns: sheets one under the other */
+  .dA.rC.rp .rpFotos{grid-template-columns:minmax(0,1fr);gap:22px;padding:24px 22px}
+  .dA.rC.rp .rpFotos li{grid-template-columns:minmax(0,38%) minmax(0,1fr);grid-template-rows:none;gap:18px;align-items:center}
+  .dA.rC.rp .rpFotos li+li{padding-top:22px;border-top:1px solid rgba(190,210,255,.14)}
+  .dA.rC.rp .rpFotos h3{font-size:20px}
+  .dA.rC.rp .rpUso{margin-top:80px;padding:0 18px}
+  .dA.rC.rp .rpUso h2{margin-bottom:24px}
+  .dA.rC.rp .rpPasos{grid-template-columns:minmax(0,1fr)}
+  .dA.rC.rp .rpPasos li,.dA.rC.rp .rpPasos li+li,.dA.rC.rp .rpPasos li:nth-child(3){grid-template-columns:60px minmax(0,1fr);column-gap:18px;row-gap:4px;padding:20px 0;border-left:0;margin-top:0}
+  .dA.rC.rp .rpPasos li+li{border-top:1px solid var(--linea)}
+  .dA.rC.rp .rpPasos .rpMarca{grid-row:1 / span 2;align-self:start}
+  .dA.rC.rp .rpPasos h3{margin-top:2px;font-size:22px}
+  .dA.rC.rp .rpMarca{width:60px;height:60px}
+    .dA.rC.rp .rpMarca span{transform:rotate(6deg);font-size:27px}
+  .dA.rC.rp .rPasos li{grid-template-columns:60px minmax(0,1fr)}
+}
+@media (max-width:420px){
+  .dA.rC.rp .rpFotos{padding:20px 16px}
+  .dA.rC.rp .rpFotos li{grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:14px}
+  .dA.rC.rp .rpFotos h3{font-size:18px}
+  .dA.rC.rp .rpT{font-size:15.5px}
+}
+
+/* before printing: a small circled mark, not the X of the coloring books */
+.dA.rC.rp .rConsejos li::before{background:none;border:2px solid var(--naranja);border-radius:50%;width:12px;height:12px;box-sizing:border-box}

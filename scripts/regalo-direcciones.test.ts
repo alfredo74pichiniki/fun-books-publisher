@@ -123,6 +123,16 @@ test('/print/movie-journal-for-couples (QR on page 127 of Movie Journal for Coup
     }
 });
 
+// Its own checks are in scripts/print-red-pen-report.test.ts.
+test('/print/red-pen-report (QR on page 189 of Vocabulary Builder and Grammar Workbook for Teens) answers 200, has no /bonus page', async () => {
+    for (const prefijo of ['', '/es']) {
+        const r = await pide(`${prefijo}/print/red-pen-report`);
+        assert.equal(r.status, 200, prefijo);
+        assert.match(r.headers.get('x-robots-tag') ?? '', /noindex, nofollow, noarchive/);
+        assert.equal((await pide(`${prefijo}/bonus/red-pen-report`)).status, 404, prefijo);
+    }
+});
+
 test('names that do not exist get the same 404 page under /print as under /bonus', async () => {
     const existe = (n: string) => getBookBySlugOrAlias(n) !== undefined;
     for (const [nombre, prefijo] of ['no-such-book', 'cozy', 'cozy-escapes-2'].flatMap((n) => [[n, ''], [n, '/es']])) {
