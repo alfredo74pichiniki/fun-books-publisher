@@ -12,7 +12,7 @@ import { PROMESAS } from '../src/catalogo/promesas';
 
 const WEB = process.env.FBP_WEB ?? 'http://localhost:3471';
 const RUTA = '/print/american-mah-jongg';
-const PDF_MD5 = '95129a5fa40ddb423149c469d2c4f83a'; // the approved file: 8 letter-size pages
+const PDF_MD5 = '1537f8d87471a4bd8d5d98be459eb99f'; // the approved file: 8 letter-size pages
 // House rules for this page (Alfredo, Dec 2026): no promise, no review request, no stars, no long dashes, and never the
 // name of the league that publishes the yearly card.
 const PROHIBIDAS = /(?<![\w-])(exclusive|unlock(ed|s)?|reviews?|stars?|rating|thank(s| you)?|extra|NMJL|league|official)(?![\w-])|[–—]/i;
@@ -90,7 +90,7 @@ test('the PDF: 200, the approved md5, noindex and its plain name when saved', as
 
 test('only the printed name exists: /bonus/ of it and names close to it are 404, and nothing public links to it', async () => {
     for (const ruta of ['/bonus/american-mah-jongg', '/es/bonus/american-mah-jongg', '/print/american-mah-jong',
-        '/print/mah-jongg', '/print/american-mahjong', '/print/american-mah-jongg-2']) {
+        '/print/mah-jongg', '/print/american-mah-jongg-2']) {
         const r = await pide(ruta);
         assert.equal(r.status, 404, ruta);
         assert.match(r.headers.get('x-robots-tag') ?? '', /noindex/, ruta);
@@ -99,5 +99,15 @@ test('only the printed name exists: /bonus/ of it and names close to it are 404,
     assert.doesNotMatch(mapa, /american-mah-jongg/);
     for (const ruta of ['/', '/books', '/about']) {
         assert.doesNotMatch(await pide(ruta).then((r) => r.text()), /american-mah-jongg/, ruta);
+    }
+});
+
+test('the spelling of the title (/print/american-mahjong) leads to the printed address, in both languages', async () => {
+    for (const [desde, hacia] of [['/print/american-mahjong', RUTA], ['/es/print/american-mahjong', '/es' + RUTA]]) {
+        const r = await pide(desde);
+        assert.equal(r.status, 308, desde);
+        assert.equal(new URL(r.headers.get('location') ?? '', WEB).pathname, hacia, desde);
+        const fin = await fetch(WEB + desde);
+        assert.equal(fin.status, 200, desde);
     }
 });

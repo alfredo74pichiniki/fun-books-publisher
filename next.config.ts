@@ -30,12 +30,17 @@ const NOMBRE_AL_GUARDAR = [
   // The Red Pen Report (/print/red-pen-report): same name as the download attribute of its link.
   { pdf: "/downloads/red-pen-report-4c2a611fbf710907.pdf", archivo: "the-red-pen-report.pdf" },
   // American Mahjong for Beginners (/print/american-mah-jongg): same name as the download attribute of its link.
-  { pdf: "/downloads/american-mah-jongg-95129a5fa40ddb42.pdf", archivo: "american-mahjong-game-night-pages.pdf" },
+  { pdf: "/downloads/american-mah-jongg-1537f8d87471a4bd.pdf", archivo: "american-mahjong-game-night-pages.pdf" },
 ];
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return PDF_MOVIDOS.map((p) => ({ source: p.antes, destination: p.ahora, permanent: true }));
+    return [
+      ...PDF_MOVIDOS.map((p) => ({ source: p.antes, destination: p.ahora, permanent: true })),
+      // American Mahjong for Beginners: the title spells "Mahjong", so a reader who types it that way lands on the printed address.
+      { source: "/print/american-mahjong", destination: "/print/american-mah-jongg", permanent: true },
+      { source: "/es/print/american-mahjong", destination: "/es/print/american-mah-jongg", permanent: true },
+    ];
   },
   // Gift pages (/bonus, /print) and their PDFs are for readers who have the book (the address is printed inside it).
   // Nothing on the site links to them, and search engines are told not to list them.
