@@ -10,13 +10,13 @@
 
 import { useCallback, useEffect, useRef, useState, type TouchEvent } from 'react';
 import { track } from '@vercel/analytics';
-import { Bebas_Neue, Special_Elite, Atkinson_Hyperlegible } from 'next/font/google';
+import { atkinson, bebasNeue, specialElite } from '@/fuentes/locales';
 import type { BirthdayTriviaBonus } from './birthday-trivia-bonus';
 import { BIRTH_YEAR_CARDS, TRIVIA_DECADES, type BirthYearCard, type TriviaQuestion } from './birthday-trivia-data';
 
-const display = Bebas_Neue({ weight: '400', subsets: ['latin'], display: 'swap', preload: false });
-const typewriter = Special_Elite({ weight: '400', subsets: ['latin'], display: 'swap', preload: false });
-const body = Atkinson_Hyperlegible({ weight: ['400', '700'], subsets: ['latin'], display: 'swap', preload: false });
+const display = bebasNeue;
+const typewriter = specialElite;
+const body = atkinson;
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const TIMERS = [0, 15, 30, 60];

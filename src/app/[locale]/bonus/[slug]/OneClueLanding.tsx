@@ -6,12 +6,12 @@
 
 import Image from 'next/image';
 import { track } from '@vercel/analytics';
-import { Bebas_Neue, Special_Elite, Atkinson_Hyperlegible } from 'next/font/google';
+import { atkinson, bebasNeue, specialElite } from '@/fuentes/locales';
 import type { OneClueBonus } from './one-clue-bonus';
 
-const display = Bebas_Neue({ weight: '400', subsets: ['latin'], display: 'swap', preload: false });
-const typewriter = Special_Elite({ weight: '400', subsets: ['latin'], display: 'swap', preload: false });
-const body = Atkinson_Hyperlegible({ weight: ['400', '700'], subsets: ['latin'], display: 'swap', preload: false });
+const display = bebasNeue;
+const typewriter = specialElite;
+const body = atkinson;
 
 /** Twelve witness statements, one of them stamped as the lie. Pure SVG, black and white like the books. */
 function Statements() {

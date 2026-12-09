@@ -6,11 +6,11 @@
 
 import Image from 'next/image';
 import { track } from '@vercel/analytics';
-import { Anton, Atkinson_Hyperlegible } from 'next/font/google';
+import { anton, atkinson } from '@/fuentes/locales';
 import type { LogicGridBonus } from './logic-grid-bonus';
 
-const display = Anton({ weight: '400', subsets: ['latin'], display: 'swap', preload: false });
-const body = Atkinson_Hyperlegible({ weight: ['400', '700'], subsets: ['latin'], display: 'swap', preload: false });
+const display = anton;
+const body = atkinson;
 
 /** A 5 x 5 block of a logic grid being solved: X marks and one O per row. Pure SVG, black and white like the book. */
 function Grid() {

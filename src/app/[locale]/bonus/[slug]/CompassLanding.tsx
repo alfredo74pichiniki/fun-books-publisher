@@ -3,11 +3,11 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { track } from '@vercel/analytics';
-import { Anton, Bitter } from 'next/font/google';
+import { anton, bitter } from '@/fuentes/locales';
 import { COMPASS_GIFTS, otherGifts, type CompassGift } from './compass-gifts';
 
-const display = Anton({ weight: '400', subsets: ['latin'], display: 'swap', preload: false });
-const body = Bitter({ weight: ['400', '600', '700'], subsets: ['latin'], display: 'swap', preload: false });
+const display = anton;
+const body = bitter;
 
 /** Compass rose. The needle swings once on load and settles pointing at the download. */
 function CompassRose({ tint }: { tint: string }) {

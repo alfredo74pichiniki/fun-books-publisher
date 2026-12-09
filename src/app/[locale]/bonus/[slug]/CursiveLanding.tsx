@@ -6,11 +6,11 @@
 
 import Image from 'next/image';
 import { track } from '@vercel/analytics';
-import { Fraunces, Atkinson_Hyperlegible } from 'next/font/google';
+import { atkinson, frauncesItalica } from '@/fuentes/locales';
 import type { CursiveBonus } from './cursive-bonus';
 
-const display = Fraunces({ weight: ['600', '900'], style: ['italic'], subsets: ['latin'], display: 'swap', preload: false });
-const body = Atkinson_Hyperlegible({ weight: ['400', '700'], subsets: ['latin'], display: 'swap', preload: false });
+const display = frauncesItalica;
+const body = atkinson;
 
 /** The three guide lines of the book: solid, dashed, solid. Pure SVG. */
 function GuideLines() {

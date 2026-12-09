@@ -6,12 +6,12 @@
 
 import Image from 'next/image';
 import { track } from '@vercel/analytics';
-import { Bebas_Neue, Anton, Atkinson_Hyperlegible } from 'next/font/google';
+import { anton, atkinson, bebasNeue } from '@/fuentes/locales';
 import type { StatesBonus } from './states-bonus';
 
-const display = Bebas_Neue({ weight: '400', subsets: ['latin'], display: 'swap', preload: false });
-const heavy = Anton({ weight: '400', subsets: ['latin'], display: 'swap', preload: false });
-const body = Atkinson_Hyperlegible({ weight: ['400', '700'], subsets: ['latin'], display: 'swap', preload: false });
+const display = bebasNeue;
+const heavy = anton;
+const body = atkinson;
 
 /** A generic highway shield with the stop number. Pure SVG. */
 function Shield() {
